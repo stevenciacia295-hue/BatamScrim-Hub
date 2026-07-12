@@ -8,7 +8,7 @@
 
 | No | Judul | Link | Keterangan |
 |----|-------|------|------------|
-| 1 | | | |
+| 1 | Demo Aplikasi BatamScrim-Hub | [Google Drive](https://drive.google.com/file/d/1c6Wwcl_Jz8zBmAfD8ocx1HyWNyls4AD4/view?usp=sharing) | Video Demonstrasi fitur web |
 | 2 | | | |
 | 3 | | | |
 
