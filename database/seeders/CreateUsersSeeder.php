@@ -11,7 +11,7 @@ class CreateUsersSeeder extends Seeder
     public function run(): void
     {
         $admin = User::create([
-            'name' => 'Stevencia',
+            'name' => 'Steven',
             'email' => 'admin2@batamscrim.com',
             'password' => bcrypt('password'),
             'role' => 'admin',
