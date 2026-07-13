@@ -21,6 +21,10 @@
                            class="px-3 py-2 text-sm font-semibold tracking-wider uppercase text-gray-300 hover:text-amber-400 border-b-2 border-transparent hover:border-amber-400 transition-all duration-200 {{ request()->routeIs('games.*') ? 'text-amber-400 border-amber-400' : '' }}">
                             Games
                         </a>
+                        <a href="{{ route('reports.index') }}"
+                           class="px-3 py-2 text-sm font-semibold tracking-wider uppercase text-gray-300 hover:text-amber-400 border-b-2 border-transparent hover:border-amber-400 transition-all duration-200 {{ request()->routeIs('reports.*') ? 'text-amber-400 border-amber-400' : '' }}">
+                            Reports
+                        </a>
                     @endif
                 </div>
             </div>
@@ -71,6 +75,7 @@
             <a href="{{ route('scrims.index') }}" class="block px-3 py-2 rounded-lg text-sm font-semibold text-gray-300 hover:bg-amber-500/10 hover:text-amber-400 {{ request()->routeIs('scrims.*') ? 'text-amber-400 bg-amber-500/10' : '' }}">Scrims</a>
             @if(Auth::user()?->role === 'admin')
                 <a href="{{ route('games.index') }}" class="block px-3 py-2 rounded-lg text-sm font-semibold text-gray-300 hover:bg-amber-500/10 hover:text-amber-400 {{ request()->routeIs('games.*') ? 'text-amber-400 bg-amber-500/10' : '' }}">Games</a>
+                <a href="{{ route('reports.index') }}" class="block px-3 py-2 rounded-lg text-sm font-semibold text-gray-300 hover:bg-amber-500/10 hover:text-amber-400 {{ request()->routeIs('reports.*') ? 'text-amber-400 bg-amber-500/10' : '' }}">Reports</a>
             @endif
             @auth
                 <hr class="border-slate-700/50 my-2">

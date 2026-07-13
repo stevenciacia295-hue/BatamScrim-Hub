@@ -3,6 +3,7 @@
 use App\Http\Controllers\GameController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\RegistrationController;
+use App\Http\Controllers\ReportController;
 use App\Http\Controllers\ScrimController;
 use Illuminate\Support\Facades\Route;
 
@@ -28,6 +29,12 @@ Route::middleware(['auth', 'verified', 'role:admin'])->group(function () {
     Route::resource('games', GameController::class)->except('show');
     Route::resource('scrims', ScrimController::class)->except(['index', 'show']);
     Route::put('/registrations/{registration}', [RegistrationController::class, 'update'])->name('registrations.update');
+
+    Route::get('/reports', [ReportController::class, 'index'])->name('reports.index');
+    Route::get('/reports/scrims', [ReportController::class, 'scrimReport'])->name('reports.scrims');
+    Route::get('/reports/users', [ReportController::class, 'userReport'])->name('reports.users');
+    Route::get('/reports/matches', [ReportController::class, 'matchReport'])->name('reports.matches');
+    Route::get('/reports/full', [ReportController::class, 'fullReport'])->name('reports.full');
 });
 
 Route::get('/scrims', [ScrimController::class, 'index'])->name('scrims.index');
